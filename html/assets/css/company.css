@@ -1,0 +1,128 @@
+.message-inner {
+    margin-top: var(--space-10);
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-10);
+}
+
+.message-img {
+    width: 220px;
+    margin: auto;
+}
+
+.message-body {
+    text-align: justify;
+}
+
+.info-list {
+    margin: var(--space-8) auto 0;
+    text-align: left;
+}
+
+.info-list dd {
+    margin-left: 0;
+    margin-bottom: var(--space-10);
+}
+
+.info-list dd:last-child {
+    margin-bottom: 0;
+}
+
+.info-list a {
+    color: #d29b00;
+}
+
+.section-services {
+    padding-bottom: 0;
+}
+
+/* 事業内容リスト：改行時もマーカーが正しくインデントされ、テキストと重ならないようにする */
+ul[role="list"].services-list {
+    max-width: 800px;
+    margin-top: var(--space-10);
+    text-align: left;
+    list-style: none;
+    padding-left: 0;
+    word-wrap: break-word;
+}
+
+ul[role="list"].services-list li {
+    display: list-item;
+    position: relative;
+    padding-left: 2em;
+    margin-bottom: 0.5em;
+    font-size: 1em;
+    line-height: 1.6;
+    unicode-bidi: isolate;
+}
+
+/* マーカー（●）を左端に固定。改行時も2行目以降は padding-left で揃う */
+ul[role="list"].services-list li::before {
+    content: "●";
+    position: absolute;
+    left: 0;
+    top: 0.35em;
+    font-size: 1em;
+    line-height: 1;
+    color: #000;
+}
+
+/* 「その他」のみマーカーを非表示 */
+ul[role="list"].services-list li:last-child::before {
+    content: none;
+}
+
+@media (min-width: 768px) {
+
+    .pc-r {
+        text-align: right;
+    }
+
+    .message-inner {
+        max-width: 48rem;
+        align-items: center;
+    }
+
+    .message-img {
+        width: 290px;
+    }
+
+    .message-body {
+        width: 430px;
+    }
+
+    .info-list {
+        display: flex;
+        flex-wrap: wrap;
+        max-width: 570px;
+        margin: var(--space-10) auto 0;
+        letter-spacing: 0.2em;
+    }
+
+    .info-list dt {
+        width: 220px;
+        border-right: 1px solid #d29b00;
+        text-align: right;
+        padding-right: 20px;
+
+    }
+
+    .info-list dd {
+        width: calc(100% - 240px);
+        margin-left: 20px;
+    }
+
+    .services-list {
+        letter-spacing: 0.1em;
+    }
+
+    ul[role="list"].services-list li {
+    display: block;
+}
+}
+
+@media (orientation: portrait) {
+    .message-body {
+        width: 100%;
+    }
+}

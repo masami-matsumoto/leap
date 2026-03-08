@@ -1,0 +1,87 @@
+ <div class="form-row">
+  <label for="subject" class="form-label">
+    <span class="form-label-required" aria-hidden="true">必須</span>ご用件
+  </label>
+  <div class="form-field">
+    [select* subject id:subject class:form-input first_as_label
+      "ご相談内容を選択してください"
+      "お仕事のご依頼・ご相談。"
+      "見積もりのご依頼・ご相談。"
+　　　"掲載・取材のご依頼・ご相談。"
+      "その他。"
+    ]
+  </div>
+</div>
+
+<div class="form-row">
+  <label for="name" class="form-label">
+    <span class="form-label-required" aria-hidden="true">必須</span>お名前
+  </label>
+  <div class="form-field">
+    [text* your-name id:name class:form-input placeholder "お名前を入れてください"]
+  </div>
+</div>
+
+<div class="form-row">
+  <label for="company" class="form-label norequired">会社名・屋号</label>
+  <div class="form-field">
+    [text company id:company class:form-input placeholder "会社名を入れてください"]
+  </div>
+</div>
+
+<div class="form-row">
+  <label for="tel1" class="form-label norequired">電話番号</label>
+  <div class="form-field form-field-tel">
+    [text tel1 id:tel1 class:form-input maxlength:4 placeholder "000"]
+    <span class="form-tel-sep">-</span>
+    [text tel2 id:tel2 class:form-input maxlength:4 placeholder "0000"]
+    <span class="form-tel-sep">-</span>
+    [text tel3 id:tel3 class:form-input maxlength:4 placeholder "0000"]
+  </div>
+</div>
+
+<div class="form-row">
+  <label for="email" class="form-label">
+    <span class="form-label-required" aria-hidden="true">必須</span>メールアドレス
+  </label>
+  <div class="form-field">
+    [email* your-email id:email class:form-input placeholder "Eメールを入力してください"]
+  </div>
+</div>
+
+<div class="form-row">
+  <label for="email-confirm" class="form-label">
+    <span class="form-label-required" aria-hidden="true">必須</span>メールアドレス（確認用）
+  </label>
+  <div class="form-field">
+    [email* your-email_confirm id:email-confirm class:form-input placeholder "Eメールを再入力してください"]
+  </div>
+</div>
+
+<div class="form-row">
+  <label for="message" class="form-label">
+    <span class="form-label-required" aria-hidden="true">必須</span>お問い合わせ内容
+  </label>
+  <div class="form-field">
+    [textarea* message id:message class:form-input class:form-textarea rows:6 placeholder "お問い合わせ内容を入力してください"]
+  </div>
+</div>
+
+<p class="form-privacy">
+  ご入力いただいた個人情報は、<br>
+  <a href="/privacy/" class="_red">プライバシーポリシー</a>に基づいて適切に取り扱います。
+</p>
+
+<p class="form-submit-wrap">
+  <button type="submit" class="btn btn-submit wpcf7-form-control wpcf7-submit">
+    <span class="btn-submit-icon" aria-hidden="true"></span>
+    送<span class="ml">信</span>
+  </button>
+
+  <script>
+document.addEventListener( 'wpcf7mailsent', function( event ) {
+  location = 'https://sub.le-ap.com/thanks/';
+}, false );
+</script>
+
+</p>

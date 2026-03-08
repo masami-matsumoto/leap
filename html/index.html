@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Design Studio LEAP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="./assets/css/styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+  <script src="./assets/js/script.js" defer></script>
+</head>
+
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a href="/" class="logo _circle">
+        <img src="./assets/img/logo.svg" alt="" width="150" height="50">
+      </a>
+      <a href="index.html#contact" class="spmenu contact-btn"><img src="./assets/img/contact@2x.png" alt="お問い合わせ"></a>
+      <nav class="nav" aria-label="メインナビゲーション">
+        <ul class="nav-list">
+          <li><a href="works.html" class="nav-link _circle"><svg class="link-svg link1"
+                xmlns="http://www.w3.org/2000/svg" viewBox="0 0 98.09 15.79" height="24" width="98">
+                <g id="header">
+                  <g>
+                    <path class="cls-1"
+                      d="M17.03,15.41h-2.38l-1.85-4.68-1.58-4.7-1.55,4.75-1.81,4.64h-2.38L0,.51h3.15l3.51,10.75L10.28.51h1.83l3.72,10.75L19.24.51h3.15l-5.36,14.9Z" />
+                    <path class="cls-1"
+                      d="M43.03,8.05c-.04,3.85-2.4,7.71-7.64,7.71s-7.66-3.77-7.66-7.68S30.23.21,35.39.21s7.68,3.94,7.64,7.83ZM30.49,8.11c.06,2.45,1.38,5.07,4.9,5.07s4.83-2.64,4.87-5.09c.04-2.51-1.36-5.32-4.87-5.32s-4.96,2.83-4.9,5.34Z" />
+                    <path class="cls-1"
+                      d="M62.57,15.41h-3.34l-4.34-4.98h-2.7v4.98h-2.81V.49c2.36,0,4.73.02,7.09.02,3.51.02,5.37,2.36,5.37,4.94,0,2.04-.94,4.11-3.77,4.68l4.51,5.09v.19ZM52.19,3.13v4.77h4.28c1.79,0,2.55-1.19,2.55-2.38s-.79-2.38-2.55-2.38h-4.28Z" />
+                    <path class="cls-1"
+                      d="M79.95.6l-6.62,7.13,7.17,7.51v.17h-3.47l-6.24-6.6v6.6h-2.81V.51h2.81v6.3l5.66-6.3h3.49v.09Z" />
+                    <path class="cls-1"
+                      d="M95.39,4.11c-.51-.85-1.92-1.66-3.53-1.66-2.09,0-3.09.87-3.09,1.98,0,1.3,1.53,1.66,3.32,1.87,3.11.38,6,1.19,6,4.75,0,3.32-2.94,4.75-6.26,4.75-3.04,0-5.38-.94-6.49-3.66l2.34-1.21c.66,1.64,2.38,2.36,4.19,2.36s3.43-.62,3.43-2.24c0-1.4-1.47-1.98-3.45-2.19-3.04-.36-5.85-1.17-5.85-4.51,0-3.06,3.02-4.32,5.77-4.34,2.32,0,4.73.66,5.85,2.96l-2.24,1.15Z" />
+                  </g>
+                </g>
+              </svg></a></li>
+          <li><a href="company.html" class="nav-link _circle"><svg class="link-svg link2"
+                xmlns="http://www.w3.org/2000/svg" viewBox="0 0 135.23 15.54" height="24" width="136">
+                <g id="header">
+                  <g>
+                    <path
+                      d="M13.56,13.33c-1.53,1.51-3.51,2.21-5.66,2.21C2.36,15.54.02,11.73,0,7.85-.02,3.96,2.51,0,7.9,0c2.02,0,3.94.77,5.47,2.28l-1.87,1.81c-.98-.96-2.3-1.4-3.6-1.4-3.6,0-5.15,2.68-5.13,5.17.02,2.47,1.45,5.04,5.13,5.04,1.3,0,2.77-.53,3.75-1.51l1.92,1.94Z" />
+                    <path
+                      d="M34.04,7.83c-.04,3.85-2.41,7.71-7.64,7.71s-7.66-3.77-7.66-7.68S21.25,0,26.4,0s7.68,3.94,7.64,7.83ZM21.51,7.9c.06,2.45,1.38,5.07,4.9,5.07s4.83-2.64,4.88-5.09c.04-2.51-1.36-5.32-4.88-5.32s-4.96,2.83-4.9,5.34Z" />
+                    <path
+                      d="M53.36,4.41l-4.85,6.47h-.55l-4.75-6.49v10.83h-2.81V.32h3.24l4.66,6.41L52.95.32h3.21v14.9h-2.81V4.41Z" />
+                    <path
+                      d="M70.09,10.81h-4.21v4.38h-2.81V.3c2.34,0,4.68-.02,7.02-.02,7.28,0,7.3,10.54,0,10.54ZM65.88,8.24h4.21c3.6,0,3.58-5.28,0-5.28h-4.21v5.28Z" />
+                    <path
+                      d="M92.3,12.39h-7.79l-1.28,2.81h-3.04L86.87.3h3.06l6.68,14.9h-3.07l-1.26-2.81ZM88.41,3.43l-2.77,6.34h5.54l-2.77-6.34Z" />
+                    <path d="M111.96.28h2.81v14.92h-1.75v.02l-7.83-10.07v10.05h-2.81V.3h2.28l7.3,9.24V.28Z" />
+                    <path
+                      d="M127.88,6.45l3.96-6.15h3.38v.13l-5.94,8.62v6.15h-2.81v-6.15L120.75.43v-.13h3.34l3.79,6.15Z" />
+                  </g>
+                </g>
+              </svg>
+            </a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <!-- for SP -->
+  <button id="hamburger" class="hamburger js-button" aria-label="メニューを開く" aria-controls="spmenu" aria-expanded="false">
+    <span class="hamburger__line" aria-hidden="true"></span></button>
+  <nav id="spmenu" class="spmenu-container js-menu" aria-label="スマホ用メニュー">
+    <div class="spmenu__inner">
+      <div class="spmenu__contact"><a href="#contact"><img src="./assets/img/contact@2x.png" alt="お問い合わせ" width="140"
+            height="35"></a></div>
+      <ul class="spmenu__list include-accordion scroll-control">
+        <li class="spmenu__main _accordion"><button class="accordionBtn" type="button"><img
+              src="./assets/img/sp-link1@2x.png" alt="" width="160" height="16"></button>
+          <ul class="spmenu__sub">
+            <li class="spmenu__item"><a href="works.html" class="spmenu__link">チラシ・ポスター</a></li>
+            <li class="spmenu__item"><a href="works.html" class="spmenu__link">広告・POP</a></li>
+            <li class="spmenu__item"><a href="works.html" class="spmenu__link">WEB制作</a></li>
+            <li class="spmenu__item"><a href="works.html" class="spmenu__link">パッケージ</a></li>
+            <li class="spmenu__item"><a href="works.html" class="spmenu__link">パンフレット</a></li>
+            <li class="spmenu__item"><a href="works.html" class="spmenu__link">ロゴ・名刺</a></li>
+            <li class="spmenu__item"><a href="works.html" class="spmenu__link">グッズ</a></li>
+            <li class="spmenu__item"><a href="works.html" class="spmenu__link">イラスト</a></li>
+            <li class="spmenu__item"><a href="works.html" class="spmenu__link">SNSバナー</a></li>
+            <li class="spmenu__item"><a href="works.html" class="spmenu__link">WORKS一覧</a></li>
+          </ul>
+        </li>
+        <li class="spmenu__main"><a href="company.html"><img src="./assets/img/sp-link2@2x.png" alt="" width="200"
+              height="16"></a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-heading">
+          <p class="hero-label"><img src="./assets/img/hero@2x.png" alt="Design Studio"></p>
+            <video class="mask" src="./assets/img/leapFV.mp4" autoplay muted playsinline
+              loop width="100%" height="auto">
+            </video>
+        </div>
+        <picture class="hero-tagline">
+          <source media="(width > 768px)" srcset="./assets/img/title.svg" width="788" height="183">
+          <img src="./assets/img/title-sp.svg" alt="" width="345" height="80">
+        </picture>
+        <div class="hero-card">
+          <div class="steps"> </div>
+          <h2 class="hero-card-title">リープは、目的に合わせて<br class="sp-br">価値を伝える、<br>実践的なデザインを製作します。</h2>
+          <div class="hero-card-body">
+            <p>
+              私たちリープは、パッケージ、販促物、広告、パンフレット、Webサイトなど、幅広い商業デザインを手がけるデザイン会社です。お客様との対話を通じて、伝えたい価値とユーザーの期待をつなぎ、目的に沿った最適なデザインを形にしています。
+            </p>
+            <p>デザインは見た目を整えるものではなく、その背景にある想いや機能を正しく伝えるための手段。紙・Webを問わず本質を見極め、手に取られ、選ばれ、信頼につながるデザインを提供します。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="works" class="section section-works">
+      <div class="section-inner">
+        <h2 class="section-title">
+          <span class="section-title-en"><img src="./assets/img/heading1.svg" alt="Works" width="245"
+              height="40"></span>
+          <span class="section-title-ja">制作実績</span>
+        </h2>
+        <div class="section-lead">
+          <p>幅広い商業デザインの制作実績を掲載しています。販促物、商品パッケージ、パンフレット、広告物、Webサイトまで多様な媒体に対応し、目的に合わせた最適な表現をご提案しています。</p>
+          <p>​掲載以外の実績も多数ございますので、お気軽にお問い合わせください。</p>
+        </div>
+        <ul class="works-categories" role="list">
+          <li><button type="button" class="works-cat-btn">チラシ・ポスター</button></li>
+          <li><button type="button" class="works-cat-btn is-active">広告・POP</button></li>
+          <li><button type="button" class="works-cat-btn">WEB制作</button></li>
+          <li><button type="button" class="works-cat-btn">パッケージ</button></li>
+          <li><button type="button" class="works-cat-btn">パンフレット</button></li>
+          <li><button type="button" class="works-cat-btn">ロゴ・名刺</button></li>
+          <li><button type="button" class="works-cat-btn">グッズ</button></li>
+          <li><button type="button" class="works-cat-btn">イラスト</button></li>
+          <li><button type="button" class="works-cat-btn">SNSバナー</button></li>
+          <li class="works-sp"><button type="button" class="works-cat-btn">WORKS 一覧</button></li>
+          <li class="works-cta-wrap">
+            <a href="works.html" class="btn btn-outline">WORKS 一覧</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="section section-projects">
+      <h2 class="section-title">
+        <span class="section-title-en"><img src="./assets/img/heading2.svg" alt="Projects" width="358px"
+            height="40"></span>
+        <span class="section-title-ja">制作事例</span>
+      </h2>
+      <p class="section-lead">制作事例の一部をご紹介します。</p>
+      <ul id="js-marquee" class="marquee-inner" role="list">
+        <li class="project-card marquee-card">
+          <p class="project-card-client">0衛星用品</p>
+          <p class="project-card-type">海外向けパッケージ</p>
+          <img src="https://placehold.co/400x300/e8d5d5/8c7355?text=Package" alt="" class="project-card-img" width="400"
+            height="300">
+        </li>
+        <li class="project-card marquee-card">
+          <p class="project-card-client">1衛星用品</p>
+          <p class="project-card-type">海外向けパッケージ</p>
+          <img src="https://placehold.co/400x300/e8d5d5/8c7355?text=Package" alt="" class="project-card-img" width="400"
+            height="300">
+        </li>
+        <li class="project-card marquee-card">
+          <p class="project-card-client">2衛星用品</p>
+          <p class="project-card-type">海外向けパッケージ</p>
+          <img src="https://placehold.co/400x300/e8d5d5/8c7355?text=Package" alt="" class="project-card-img" width="400"
+            height="300">
+        </li>
+        <li class="project-card marquee-card">
+          <p class="project-card-client">3衛星用品</p>
+          <p class="project-card-type">海外向けパッケージ</p>
+          <img src="https://placehold.co/400x300/e8d5d5/8c7355?text=Package" alt="" class="project-card-img" width="400"
+            height="300">
+        </li>
+        <li class="project-card marquee-card">
+          <p class="project-card-client">4衛星用品</p>
+          <p class="project-card-type">海外向けパッケージ</p>
+          <img src="https://placehold.co/400x300/e8d5d5/8c7355?text=Package" alt="" class="project-card-img" width="400"
+            height="300">
+        </li>
+        <li class="project-card marquee-card">
+          <p class="project-card-client">衛星用品</p>
+          <p class="project-card-type">海外向けパッケージ</p>
+          <img src="https://placehold.co/400x300/e8d5d5/8c7355?text=Package" alt="" class="project-card-img" width="400"
+            height="300">
+        </li>
+        <li class="project-card marquee-card">
+          <p class="project-card-client">衛星用品</p>
+          <p class="project-card-type">海外向けパッケージ</p>
+          <img src="https://placehold.co/400x300/e8d5d5/8c7355?text=Package" alt="" class="project-card-img" width="400"
+            height="300">
+        </li>
+        <li class="project-card marquee-card">
+          <p class="project-card-client">衛星用品</p>
+          <p class="project-card-type">海外向けパッケージ</p>
+          <img src="https://placehold.co/400x300/e8d5d5/8c7355?text=Package" alt="" class="project-card-img" width="400"
+            height="300">
+        </li>
+      </ul>
+      <!-- Swiper -->
+      <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <div class="project-card">
+              <p class="project-card-client">衛星用品</p>
+              <p class="project-card-type">海外向けパッケージ</p>
+              <img src="https://placehold.co/400x300/e8d5d5/8c7355?text=Package" alt="" class="project-card-img"
+                width="400" height="300">
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="project-card">
+              <p class="project-card-client">衛星用品</p>
+              <p class="project-card-type">海外向けパッケージ</p>
+              <img src="https://placehold.co/400x300/e8d5d5/8c7355?text=Package" alt="" class="project-card-img"
+                width="400" height="300">
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="project-card">
+              <p class="project-card-client">衛星用品</p>
+              <p class="project-card-type">海外向けパッケージ</p>
+              <img src="https://placehold.co/400x300/e8d5d5/8c7355?text=Package" alt="" class="project-card-img"
+                width="400" height="300">
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="project-card">
+              <p class="project-card-client">衛星用品</p>
+              <p class="project-card-type">海外向けパッケージ</p>
+              <img src="https://placehold.co/400x300/e8d5d5/8c7355?text=Package" alt="" class="project-card-img"
+                width="400" height="300">
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="project-card">
+              <p class="project-card-client">衛星用品</p>
+              <p class="project-card-type">海外向けパッケージ</p>
+              <img src="https://placehold.co/400x300/e8d5d5/8c7355?text=Package" alt="" class="project-card-img"
+                width="400" height="300">
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="project-card">
+              <p class="project-card-client">衛星用品</p>
+              <p class="project-card-type">海外向けパッケージ</p>
+              <img src="https://placehold.co/400x300/e8d5d5/8c7355?text=Package" alt="" class="project-card-img"
+                width="400" height="300">
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="project-card">
+              <p class="project-card-client">衛星用品</p>
+              <p class="project-card-type">海外向けパッケージ</p>
+              <img src="https://placehold.co/400x300/e8d5d5/8c7355?text=Package" alt="" class="project-card-img"
+                width="400" height="300">
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="project-card">
+              <p class="project-card-client">衛星用品</p>
+              <p class="project-card-type">海外向けパッケージ</p>
+              <img src="https://placehold.co/400x300/e8d5d5/8c7355?text=Package" alt="" class="project-card-img"
+                width="400" height="300">
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="project-card">
+              <p class="project-card-client">衛星用品</p>
+              <p class="project-card-type">海外向けパッケージ</p>
+              <img src="https://placehold.co/400x300/e8d5d5/8c7355?text=Package" alt="" class="project-card-img"
+                width="400" height="300">
+            </div>
+          </div>
+        </div>
+        <div class="swiper-button-prev">
+        </div>
+        <div class="swiper-button-next">
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-contact">
+      <div class="section-inner">
+        <h2 class="section-title">
+          <span class="section-title-en"><img src="./assets/img/heading3.svg" alt="Contact" width="318px"
+              height="40"></span>
+          <span class="section-title-ja">お問い合わせ</span>
+        </h2>
+        <div class="section-lead">
+          <p>Webサイトのデザイン制作まで幅広く対応し、目的に応じた最適な表現をご提案いたします。伝えたい内容を丁寧に整理し、成果につながるクリエイティブでサポートいたします。
+            まずはお気軽にご相談ください。</p>
+
+          <p>※営業時間内のお問い合わせは基本翌日までにご返信いたします。
+            お問い合わせ内容によっては、返信にお時間いただきますので予めご了承ください。</p>
+        </div>
+        <div class="contact-inner">
+        <form class="contact-form" action="#" method="post" novalidate>
+          <div class="form-row">
+            <label for="subject" class="form-label"><span class="form-label-required"
+                aria-hidden="true">必須</span>ご用件</label>
+            <div class="form-field">
+              <select type="text" id="subject" name="subject" class="form-input">
+                <option value="ご相談内容を選択してください" selected disabled>ご相談内容を選択してください</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <label for="name" class="form-label"><span class="form-label-required"
+                aria-hidden="true">必須</span>お名前</label>
+            <div class="form-field">
+              <input type="text" id="name" name="name" placeholder="お名前を入れてください" class="form-input">
+            </div>
+          </div>
+          <div class="form-row">
+            <label for="company" class="form-label norequired">会社名・屋号</label>
+            <div class="form-field">
+              <input type="text" id="company" name="company" placeholder="会社名を入れてください" class="form-input">
+            </div>
+          </div>
+          <div class="form-row">
+            <label for="tel1" class="form-label norequired">電話番号</label>
+            <div class="form-field form-field-tel">
+              <input type="tel" id="tel1" name="tel1" placeholder="000" class="form-input" maxlength="4">
+              <span class="form-tel-sep">-</span>
+              <input type="tel" id="tel2" name="tel2" placeholder="0000" class="form-input" maxlength="4">
+              <span class="form-tel-sep">-</span>
+              <input type="tel" id="tel3" name="tel3" placeholder="0000" class="form-input" maxlength="4">
+            </div>
+          </div>
+          <div class="form-row">
+            <label for="email" class="form-label"><span class="form-label-required"
+                aria-hidden="true">必須</span>メールアドレス</label>
+            <div class="form-field">
+              <input type="email" id="email" name="email" placeholder="Eメールを入力してください" class="form-input">
+            </div>
+          </div>
+          <div class="form-row">
+            <label for="email-confirm" class="form-label"><span class="form-label-required"
+                aria-hidden="true">必須</span>メールアドレス（確認用）</label>
+            <div class="form-field">
+              <input type="email" id="email-confirm" name="email_confirm" placeholder="Eメールを再入力してください"
+                class="form-input">
+            </div>
+          </div>
+          <div class="form-row">
+            <label for="message" class="form-label"><span class="form-label-required"
+                aria-hidden="true">必須</span>お問い合わせ内容</label>
+            <div class="form-field">
+              <textarea id="message" name="message" placeholder="お問い合わせ内容を入力してください" class="form-input form-textarea"
+                rows="6"></textarea>
+            </div>
+          </div>
+          <p class="form-privacy">ご入力いただいた個人情報は、<br><a href="privacy.html" class="_red">プライバシーポリシー</a>に基づいて適切に取り扱います。
+          </p>
+          <p class="form-submit-wrap">
+            <button type="submit" class="btn btn-submit">
+              <span class="btn-submit-icon" aria-hidden="true"></span>
+              送<span class="ml">信</span>
+            </button>
+          </p>
+        </form>
+        </div>
+      </div>
+    </section>
+    <div class="sticky-cta">
+      <a href="index.html#contact">
+        <img src="./assets/img/sticky@2x.png" alt="お問い合わせ">
+      </a>
+    </div>
+    <a href="#top" class="js-backToTop btn-pagetop" aria-label="ページ上部に戻る">TOP</a>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <ul class="footer-spmenu">
+        <li><a href="works.html">WORKS 制作実績</a></li>
+        <li><a href="company.html">COMPANY 会社概要</a></li>
+      </ul>
+      <div class="footer-info">
+        <p class="footer-company">株式会社リープ</p>
+        <address class="footer-address">
+          〒141-0021 <br>
+          東京都品川区上大崎3-5-8-1301</address>
+        <p>03-6261-0581<br>
+          <a href="mailto:office@le-ap.com">office@le-ap.com</a>
+        </p>
+        <p class="footer-privacy"><a href="privacy.html">プライバシーポリシー</a></p>
+        <p class="footer-copy">Copyright (C) 2025 leap all rights reserved.</p>
+      </div>
+      <div class="footer-pcmenu">
+        <ul class="pcmenu__list">
+          <li class="pcmenu__title">・WORKS 制作実績
+            <ul class="pcmenu__sub">
+              <li class="pcmenu__item"><a href="" class="pcmenu__link">チラシ・ポスター</a></li>
+              <li class="pcmenu__item"><a href="" class="pcmenu__link">広告・POP</a></li>
+              <li class="pcmenu__item"><a href="" class="pcmenu__link">WEB制作</a></li>
+              <li class="pcmenu__item"><a href="" class="pcmenu__link">パッケージ</a></li>
+              <li class="pcmenu__item"><a href="" class="pcmenu__link">パンフレット</a></li>
+              <li class="pcmenu__item"><a href="" class="pcmenu__link">ロゴ・名刺</a></li>
+              <li class="pcmenu__item"><a href="" class="pcmenu__link">グッズ</a></li>
+              <li class="pcmenu__item"><a href="" class="pcmenu__link">イラスト</a></li>
+              <li class="pcmenu__item"><a href="" class="pcmenu__link">SNSバナー</a></li>
+            </ul>
+          </li>
+        </ul>
+        <p class="pcmenu__title"><a href="company.html">・COMPANY 会社概要</a>
+        </p>
+        <div class="footer-social">
+          <a href="#" class="footer-social-link" aria-label="Instagram">
+            <img src="./assets/img/instagram.svg" alt="" class="footer-social-icon" width="48" height="48">
+          </a>
+        </div>
+      </div>
+      <div class="footer-social-sp">
+        <a href="#" class="footer-social-link" aria-label="Instagram">
+          <img src="./assets/img/instagram.svg" alt="" class="footer-social-icon" width="48" height="48">
+        </a>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>
